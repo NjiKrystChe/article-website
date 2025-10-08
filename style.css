@@ -1,0 +1,94 @@
+ /* Reset and base styles */
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e90ff;
+      color: #fff;
+      text-align: center;
+      padding: 1rem 0;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    /* Container for all articles */
+    .article-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Individual article card */
+    .article {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .article:hover {
+      transform: translateY(-5px);
+    }
+
+    .article img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+    }
+
+    .article-content {
+      padding: 1rem;
+    }
+
+    .article-content h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #1e90ff;
+    }
+
+    .article-content p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+      color: #555;
+    }
+
+    .article-content button {
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .article-content button:hover {
+      background-color: #0a74da;
+    }
+
+    /* Responsive design */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .article-content h2 {
+        font-size: 1rem;
+      }
+    }
